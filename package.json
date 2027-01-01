@@ -1,0 +1,16 @@
+{
+  "name": "aether-studio",
+  "version": "1.0.0",
+  "description": "Aether — 100% Offline Ambient & Jazz-Hop Mobile DAW",
+  "private": true,
+  "scripts": {
+    "build": "echo Static offline bundle ready"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/core": "^6.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.0"
+  }
+}
